@@ -1,1 +1,1 @@
-Site: http://androiduix.com
+AndroidUIX
