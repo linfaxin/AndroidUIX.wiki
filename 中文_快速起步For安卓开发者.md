@@ -15,10 +15,9 @@
 5. 开发者社区. 所有API文档用法和问题等都可以从Android社区和官网找到.
 
 
-### Sample App
+### Showcase
 
-* [Sample App](http://linfaxin.com/AndroidUIX/sample/main.html)
-* [干货WebApp](http://linfaxin.com/GankWebApp)
+[Showcase](http://androiduix.com/showcase/index.html)
 
 
 ### 高性能的原因:Canvas
