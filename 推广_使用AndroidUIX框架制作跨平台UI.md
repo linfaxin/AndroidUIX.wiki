@@ -131,6 +131,7 @@ module my.app {
 * PopupWindow
 * SeekBar
 * RatingBar
+
 所有组件的文档和用法都可以在Android开发者官网或搜索找到。
 
 ## 嵌入App/打包成App
