@@ -104,6 +104,35 @@ module my.app {
 ![DebugJSCode](http://oahqm4hdr.bkt.clouddn.com/DebugJSCode.png-w900)
 
 
+## UI组件一览
+
+目前已移植了大部分常用的官方组件：
+* TextView
+* ImageView
+* Button
+* ImageButton
+* CheckBox
+* RadioButton
+* RadioGroup
+* EditText
+* FrameLayout
+* LinearLayout
+* RelativeLayout
+* ProgressBar
+* ScrollView
+* HorizontalScrollView
+* Spinner
+* Toast
+* ListView
+* GridView
+* ExpandableListView
+* WebView
+* NumberPicker
+* PopupWindow
+* SeekBar
+* RatingBar
+所有组件的文档和用法都可以在Android开发者官网或搜索找到。
+
 ## 嵌入App/打包成App
 
 在浏览器里，AndroidUIX 使用 web canvas 渲染界面。
